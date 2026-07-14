@@ -1,0 +1,7 @@
+2026-07-13 11:39:50  INFO   app.main                                  ExpenseFlow API starting up — logs → C:\Users\dhandhan\Desktop\expense_flow_api\logs\app.log
+2026-07-13 11:39:50  INFO   sqlalchemy.engine.Engine                  BEGIN (implicit)
+2026-07-13 11:39:50  INFO   sqlalchemy.engine.Engine                  PRAGMA main.table_info("expenses")
+2026-07-13 11:39:50  INFO   sqlalchemy.engine.Engine                  [raw sql] ()
+2026-07-13 11:39:50  INFO   sqlalchemy.engine.Engine                  COMMIT
+2026-07-13 11:40:00  INFO   app.middleware.request_logger             GET    /docs                               200      0.9ms  req_id=bfd7b28f
+2026-07-13 11:40:00  INFO   app.middleware.request_logger             GET    /openapi.json                       200     39.7ms  req_id=44375394
